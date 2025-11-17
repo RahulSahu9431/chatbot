@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Widget</title>
+    <link rel="stylesheet" href="/static/main.css">
+</head>
+
+<body>
+
+    <div class="chat-widget">
+
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <h2>Chat with Rifa!</h2>
+                <p class="online"><span class="green-dot"></span>We’re online!</p>
+            </div>
+            <div class="header-options">ᐯ</div>
+        </div>
+
+        <!-- Chat Body -->
+        <div id="chat-body" class="chat-body">
+
+            <!-- Image Message Example -->
+            <div class="bot-img-msg">
+                <img src="{{ url_for('static', filename='RideFare.png') }}" class="preview-img">
+            </div>
+
+            <!-- Bot Text Message -->
+            <div class="message bot">
+                Hi, I’m Rifa — your smart mobility assistant from RideFare. I help you explore features, answer
+                questions, and guide you through everything related to RideFare.
+            </div>
+
+            <!-- Suggestion Buttons -->
+            <div class="suggestions">
+                <div class="s-btn">Search.</div>
+                <div class="s-btn active">Compare.</div>
+                <div class="s-btn">Choose.</div>
+                <div class="s-btn active">Ride Smarter.</div>
+            </div>
+
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Enter your message..." autocomplete="off">
+            <button id="send-btn" class="send-btn">➤</button>
+        </div>
+
+    </div>
+
+    <script src="/static/main.js"></script>
+</body>
+
+</html>
